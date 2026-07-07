@@ -11,7 +11,7 @@ MySQL 5.7及以上
 ### 一键安装：
 
 ```Bash
-wget -O Xiaolan-CDN-Node-V0.1.0-Install.sh https://github.com/Xiaolan2333/Xiaolan-CDN-Node/releases/download/Xiaolan-CDN-Node-V0.1.0/Xiaolan-CDN-Node-V0.1.0-Install.sh && chmod 777 Xiaolan-CDN-Node-V0.1.0-Install.sh && ./Xiaolan-CDN-Node-V0.1.0-Install.sh
+apt update && apt install wget unzip -y && wget -O Xiaolan-CDN-Node-V0.1.0-Install.sh https://github.com/Xiaolan2333/Xiaolan-CDN-Node/releases/download/Xiaolan-CDN-Node-V0.1.0/Xiaolan-CDN-Node-V0.1.0-Install.sh && chmod 777 Xiaolan-CDN-Node-V0.1.0-Install.sh && ./Xiaolan-CDN-Node-V0.1.0-Install.sh
 ```
 
 ### 编译安装（此处以V0.1.0作演示）：
