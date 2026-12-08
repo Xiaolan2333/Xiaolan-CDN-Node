@@ -1,3 +1,6 @@
+# 自V0.2.0起已将主控和节点合并为一个仓库，本仓库暂做存档
+# [https://github.com/Xiaolan2333/Xiaolan-CDN](https://github.com/Xiaolan2333/Xiaolan-CDN)
+
 # Xiaolan-CDN-Node
 
 ## 环境要求：
